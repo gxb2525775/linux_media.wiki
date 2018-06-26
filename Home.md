@@ -16,11 +16,6 @@ sudo make install
 sudo reboot
 ```
 
-## ** **
-
-```
-
-```
 
 ## **Upgrading sources and re-installing**
 
