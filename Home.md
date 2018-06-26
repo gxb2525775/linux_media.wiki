@@ -1,7 +1,7 @@
 Welcome to the wiki!
 ## Support
 
-If you have any any questions, please send an email to support@tbsdtv.com. Your comments and advice will be highly appreciated.
+If you have any any questions, please send an email to support@stavix.com. Your comments and advice will be highly appreciated.
 
 ## **Downloading and building**
 
