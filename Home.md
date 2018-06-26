@@ -16,7 +16,7 @@ sudo make install
 sudo reboot
 ```
 
-## **Firmware**
+## ** **
 
 ```
 
