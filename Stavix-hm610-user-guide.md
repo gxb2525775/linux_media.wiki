@@ -37,21 +37,21 @@ sudo apt-get install vlc
 ## **Install mumudvb**
 
 ```
-# apt-get install git subversion make gcc libtool gettext dvb-apps
-#git clone https://code.videolan.org/videolan/libdvbcsa.git
-#sudo apt-get install dh-autoreconf
-#cd libdvbcsa
-#./bootstrap
-#sudo ./configure --prefix=/usr
-#sudo make
-#sudo make install
-#cd ..
-#git clone git://github.com/braice/MuMuDVB.git
-#cd MuMuDVB
-#autoreconf -i -f
-#./configure --prefix=/usr --enable-cam-support --enable-scam-support
-#make
-#sudo make install
+apt-get install git subversion make gcc libtool gettext dvb-apps
+git clone https://code.videolan.org/videolan/libdvbcsa.git
+sudo apt-get install dh-autoreconf
+cd libdvbcsa
+./bootstrap
+sudo ./configure --prefix=/usr
+sudo make
+sudo make install
+cd ..
+git clone git://github.com/braice/MuMuDVB.git
+cd MuMuDVB
+autoreconf -i -f
+./configure --prefix=/usr --enable-cam-support --enable-scam-support
+make
+sudo make install
 ```
 
 ## FAQ
