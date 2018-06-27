@@ -1,6 +1,6 @@
 Welcome to the wiki!Stavix latest News and new product you can find here http://www.stavix.cn
 
-## **Downloading and building**
+## Downloading and building
 
 ```
 git clone https://github.com/gxb2525775/media_build.git
