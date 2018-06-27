@@ -1,4 +1,5 @@
->Welcome to the wiki!Stavix latest News and new product you can find here http://www.stavix.cn
+Welcome to the wiki!Stavix latest News and new product you can find here http://www.stavix.cn
+For more than one card running on the same computer, see
 
 ## **Downloading and building**
 
