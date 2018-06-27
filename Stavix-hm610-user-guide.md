@@ -63,7 +63,7 @@ If you find module load errors like "module has wrong symbol version", this mean
    sudo rm -rf /lib/modules/ uname -r /kernel/drivers/media/*
    
    ```
-Some questions of netizens are all here. Please check if necessary.Here https://github.com/tbsdtv/linux_media/issues
+Some questions of netizens are all here. https://github.com/tbsdtv/linux_media/issues
 
 thank you!
 
