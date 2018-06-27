@@ -2,7 +2,7 @@
 
 >For more than one card running on the same computer, see https://github.com/gxb2525775/Multi-Cards-Usage.git
 
-## **Downloading and building**
+## **Downloading and installing**
 
 ```
 git clone https://github.com/gxb2525775/media_build.git
